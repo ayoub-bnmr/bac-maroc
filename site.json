@@ -8,7 +8,7 @@
   "publisher": "Ayoub Bnmr",
   "goatcounter": "https://bacmaroc.goatcounter.com/count",
   "default_image": "assets/share.png",
-  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://bauval.org https://*.highperformanceformat.com https://*.adsterra.com https://*.bauval.org https://*.profitablecpmratenetwork.com https://*.topcreativeformat.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
   "nav": [
     {
       "slug": "national",
@@ -29,7 +29,7 @@
   ],
   "ads": {
     "top": "",
-    "bottom": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/db9e5ebbe58d3a5bfac6bd0b5448fe94\"></script><div id=\"container-db9e5ebbe58d3a5bfac6bd0b5448fe94\"></div>"
+    "bottom": ""
   },
   "notfound": "<!doctype html><html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\"><title>الصفحة غير موجودة</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/bac-maroc/assets/style.css\"></head><body><main class=\"wrap\"><h1>الصفحة غير موجودة</h1><p>عد إلى <a href=\"/bac-maroc/\">الصفحة الرئيسية</a>.</p></main></body></html>",
   "label_updated": "آخر تحيين",
