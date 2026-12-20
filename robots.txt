@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bac-maroc-guide.netlify.app/sitemap.xml
+Sitemap: https://bacmaroc.surge.sh/sitemap.xml
