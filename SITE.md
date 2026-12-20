@@ -42,9 +42,7 @@ Network status: Adsterra (removed, its creatives could not be filtered), Hilltop
 
 ## Unfinished, and what to do next
 
-- Lessons: only three subject pages exist (maths limites, physique RC, SVT heredite) out of the full programme. This is the site's biggest gap and the cheapest to fill, one lesson plus one corrected exercise per subject per day.
-- 2027 exam dates are not published by the ministry. The calendar page must keep saying so rather than inventing dates.
-- French subject pages are partial.
+- Lessons: six lesson pages now (maths limites in French, physique RC, SVT heredite, plus Arabic sequences and radioactive decay, and the revision-organisation page). The programme is far from covered; this remains the biggest and cheapest gap on the network. Add one Arabic lesson with a corrected exercise at a time, from the ministry programme.
 
 ## How this site is built and deployed
 
