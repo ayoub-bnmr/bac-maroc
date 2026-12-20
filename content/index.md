@@ -41,8 +41,8 @@ changefreq: daily
 <h2>دروس مع تمارين مصححة</h2>
 <ul>
 <li><a href="/dorous/maths-limites/">الرياضيات: النهايات والاستمرارية</a> — درس مع تصحيح مفصل.</li>
-<li><a href="/dorous/physique-mecanique/">الفيزياء: القوانين والحركة</a> — درس وتطبيق مصحح.</li>
-<li><a href="/dorous/svt-genetique/">علوم الحياة والأرض: الوراثة</a> — المفاهيم والتمرين.</li>
+<li><a href="/dorous/physique-rc/">الفيزياء: القوانين والحركة</a> — درس وتطبيق مصحح.</li>
+<li><a href="/dorous/svt-heredite/">علوم الحياة والأرض: الوراثة</a> — المفاهيم والتمرين.</li>
 </ul>
 
 <h2>كيف نكتب هذا الموقع</h2>
