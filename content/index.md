@@ -16,10 +16,10 @@ changefreq: daily
 
 <h2>ابدأ من هنا</h2>
 <div class="grid">
-<div class="card"><span class="tag">الأساس</span><h3><a href="/bac-maroc/moyenne/">كيف يُحسب معدل البكالوريا</a></h3><p>الصيغة الرسمية: 50% وطني، 25% جهوي، 25% مراقبة مستمرة. مع حاسبة تجرب فيها نقطك.</p></div>
-<div class="card"><span class="tag">الأساس</span><h3><a href="/bac-maroc/national/">الامتحان الوطني: البنية والتواريخ</a></h3><p>الدورة العادية والاستدراكية، عدد المترشحين، وكيف تُنظم الأيام.</p></div>
-<div class="card"><span class="tag">الشعب</span><h3><a href="/bac-maroc/maamilat/">المعاملات حسب كل شعبة</a></h3><p>جدول كامل: العلوم الرياضية، الفيزيائية، علوم الحياة والأرض، الاقتصاد، الآداب.</p></div>
-<div class="card"><span class="tag">المنهجية</span><h3><a href="/bac-maroc/methodes/">كيف تُمنح النقط فعلاً</a></h3><p>ما يبحث عنه المصحح، وكيف تكتب ورقة تُقرأ في ثلاث دقائق.</p></div>
+<div class="card"><span class="tag">الأساس</span><h3><a href="/moyenne/">كيف يُحسب معدل البكالوريا</a></h3><p>الصيغة الرسمية: 50% وطني، 25% جهوي، 25% مراقبة مستمرة. مع حاسبة تجرب فيها نقطك.</p></div>
+<div class="card"><span class="tag">الأساس</span><h3><a href="/national/">الامتحان الوطني: البنية والتواريخ</a></h3><p>الدورة العادية والاستدراكية، عدد المترشحين، وكيف تُنظم الأيام.</p></div>
+<div class="card"><span class="tag">الشعب</span><h3><a href="/maamilat/">المعاملات حسب كل شعبة</a></h3><p>جدول كامل: العلوم الرياضية، الفيزيائية، علوم الحياة والأرض، الاقتصاد، الآداب.</p></div>
+<div class="card"><span class="tag">المنهجية</span><h3><a href="/methodes/">كيف تُمنح النقط فعلاً</a></h3><p>ما يبحث عنه المصحح، وكيف تكتب ورقة تُقرأ في ثلاث دقائق.</p></div>
 </div>
 
 <h2>ما تحتاج معرفته الآن</h2>
@@ -32,17 +32,17 @@ changefreq: daily
 
 <h2>منهجية مادة بمادة</h2>
 <ul>
-<li><a href="/bac-maroc/methodes/philosophie/">الفلسفة: تحليل نص ومقال</a> — كيف تُبنى الإشكالية، وكيف يُستعمل النص دون تلخيصه.</li>
-<li><a href="/bac-maroc/methodes/arabe/">اللغة العربية: تحليل النص الأدبي</a> — من القراءة إلى الكتابة في أربع مراحل.</li>
-<li><a href="/bac-maroc/methodes/francais/">الفرنسية: dissertation وcommentaire</a> — الفرق بينهما وما يطلبه كل واحد.</li>
-<li><a href="/bac-maroc/methodes/histoire-geo/">التاريخ والجغرافيا: المقال والمصطلحات</a> — الجدول الزمني والمفاهيم.</li>
+<li><a href="/methodes/philosophie/">الفلسفة: تحليل نص ومقال</a> — كيف تُبنى الإشكالية، وكيف يُستعمل النص دون تلخيصه.</li>
+<li><a href="/methodes/arabe/">اللغة العربية: تحليل النص الأدبي</a> — من القراءة إلى الكتابة في أربع مراحل.</li>
+<li><a href="/methodes/francais/">الفرنسية: dissertation وcommentaire</a> — الفرق بينهما وما يطلبه كل واحد.</li>
+<li><a href="/methodes/histoire-geo/">التاريخ والجغرافيا: المقال والمصطلحات</a> — الجدول الزمني والمفاهيم.</li>
 </ul>
 
 <h2>دروس مع تمارين مصححة</h2>
 <ul>
-<li><a href="/bac-maroc/dorous/maths-limites/">الرياضيات: النهايات والاستمرارية</a> — درس مع تصحيح مفصل.</li>
-<li><a href="/bac-maroc/dorous/physique-mecanique/">الفيزياء: القوانين والحركة</a> — درس وتطبيق مصحح.</li>
-<li><a href="/bac-maroc/dorous/svt-genetique/">علوم الحياة والأرض: الوراثة</a> — المفاهيم والتمرين.</li>
+<li><a href="/dorous/maths-limites/">الرياضيات: النهايات والاستمرارية</a> — درس مع تصحيح مفصل.</li>
+<li><a href="/dorous/physique-mecanique/">الفيزياء: القوانين والحركة</a> — درس وتطبيق مصحح.</li>
+<li><a href="/dorous/svt-genetique/">علوم الحياة والأرض: الوراثة</a> — المفاهيم والتمرين.</li>
 </ul>
 
 <h2>كيف نكتب هذا الموقع</h2>

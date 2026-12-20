@@ -11,9 +11,9 @@ priority: 0.9
 <p class="lead">كل درس هنا مبني على شكل: ملخص المفاهيم، ثم تمرين من نوع الامتحان الوطني، ثم تصحيح مفصّل يشرح لماذا هذه الخطوة قبل تلك.</p>
 
 <div class="grid">
-<div class="card"><span class="tag">Maths</span><h3><a href="/bac-maroc/dorous/maths-limites/">النهايات والاستمرارية</a></h3><p>درس بالفرنسية (كما تُدرس المادة)، مع تمرين على الاستمرارية ومبرهنة القيم الوسطية.</p></div>
-<div class="card"><span class="tag">Physique</span><h3><a href="/bac-maroc/dorous/physique-rc/">ثنائي القطب RC</a></h3><p>شحن وتفريغ المكثف، المعادلة التفاضلية، وتمرين بالحساب.</p></div>
-<div class="card"><span class="tag">SVT</span><h3><a href="/bac-maroc/dorous/svt-heredite/">الوراثة</a></h3><p>قوانين مندل، الاحتمالات، وتحليل نتيجة تزاوج.</p></div>
+<div class="card"><span class="tag">Maths</span><h3><a href="/dorous/maths-limites/">النهايات والاستمرارية</a></h3><p>درس بالفرنسية (كما تُدرس المادة)، مع تمرين على الاستمرارية ومبرهنة القيم الوسطية.</p></div>
+<div class="card"><span class="tag">Physique</span><h3><a href="/dorous/physique-rc/">ثنائي القطب RC</a></h3><p>شحن وتفريغ المكثف، المعادلة التفاضلية، وتمرين بالحساب.</p></div>
+<div class="card"><span class="tag">SVT</span><h3><a href="/dorous/svt-heredite/">الوراثة</a></h3><p>قوانين مندل، الاحتمالات، وتحليل نتيجة تزاوج.</p></div>
 </div>
 
 <h2>كيف تستعمل صفحة درس</h2>
