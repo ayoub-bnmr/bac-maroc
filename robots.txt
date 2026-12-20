@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ayoub-bnmr.github.io/bac-maroc/sitemap.xml
+Sitemap: https://bac-maroc-guide.netlify.app/sitemap.xml
