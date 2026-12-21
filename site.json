@@ -1,7 +1,7 @@
 {
   "name": "باك المغرب",
   "tagline": "الامتحان الوطني للباك: التواريخ، المعاملات، منهجية الإجابة، ودروس مع تمارين مصححة.",
-  "base_url": "https://bacmaroc.surge.sh",
+  "base_url": "https://ayoub-bnmr.github.io/bac-maroc",
   "default_lang": "ar",
   "dir": "rtl",
   "print_label": "طبع هذه الصفحة",

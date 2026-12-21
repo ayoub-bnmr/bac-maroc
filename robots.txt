@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bacmaroc.surge.sh/sitemap.xml
+Sitemap: https://ayoub-bnmr.github.io/bac-maroc/sitemap.xml
