@@ -1,43 +1,43 @@
 {
-  "name": "باك المغرب",
-  "tagline": "الامتحان الوطني للباك: التواريخ، المعاملات، منهجية الإجابة، ودروس مع تمارين مصححة.",
-  "base_url": "https://ayoub-bnmr.github.io/bac-maroc",
-  "default_lang": "ar",
-  "dir": "rtl",
-  "print_label": "طبع هذه الصفحة",
-  "publisher": "Ayoub Bnmr",
-  "goatcounter": "https://bacmaroc.goatcounter.com/count",
-  "default_image": "assets/share.png",
-  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://gc.zgo.at https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
-  "nav": [
-    {
-      "slug": "national",
-      "label": "الامتحان الوطني"
-    },
-    {
-      "slug": "moyenne",
-      "label": "حساب المعدل"
-    },
-    {
-      "slug": "methodes",
-      "label": "منهجية الإجابة"
-    },
-    {
-      "slug": "dorous",
-      "label": "دروس وتمارين"
-    }
-  ],
-  "ads": {
-    "top": "",
-    "mid": "",
-    "bottom": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>"
+ "name": "باك المغرب",
+ "tagline": "الامتحان الوطني للباك: التواريخ، المعاملات، منهجية الإجابة، ودروس مع تمارين مصححة.",
+ "base_url": "https://ayoub-bnmr.github.io/bac-maroc",
+ "default_lang": "ar",
+ "dir": "rtl",
+ "print_label": "طبع هذه الصفحة",
+ "publisher": "Ayoub Bnmr",
+ "goatcounter": "https://bacmaroc.goatcounter.com/count",
+ "default_image": "assets/share.png",
+ "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://gc.zgo.at https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+ "nav": [
+  {
+   "slug": "national",
+   "label": "الامتحان الوطني"
   },
-  "notfound": "<!doctype html><html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\"><title>الصفحة غير موجودة</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/bac-maroc/assets/style.css\"></head><body><main class=\"wrap\"><h1>الصفحة غير موجودة</h1><p>عد إلى <a href=\"/bac-maroc/\">الصفحة الرئيسية</a>.</p></main></body></html>",
-  "label_updated": "آخر تحيين",
-  "label_checked_sep": " · المعطيات محيّنة في ",
-  "label_home": "الرئيسية",
-  "footer_note": "Exam dates appear only when the ministry publishes them.",
-  "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>",
-  "daily_label": "تمرين اليوم",
-  "daily_label_fr": "L'exercice du jour"
+  {
+   "slug": "moyenne",
+   "label": "حساب المعدل"
+  },
+  {
+   "slug": "methodes",
+   "label": "منهجية الإجابة"
+  },
+  {
+   "slug": "dorous",
+   "label": "دروس وتمارين"
+  }
+ ],
+ "ads": {
+  "top": "",
+  "mid": "",
+  "bottom": ""
+ },
+ "notfound": "<!doctype html><html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\"><title>الصفحة غير موجودة</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/bac-maroc/assets/style.css\"></head><body><main class=\"wrap\"><h1>الصفحة غير موجودة</h1><p>عد إلى <a href=\"/bac-maroc/\">الصفحة الرئيسية</a>.</p></main></body></html>",
+ "label_updated": "آخر تحيين",
+ "label_checked_sep": " · المعطيات محيّنة في ",
+ "label_home": "الرئيسية",
+ "footer_note": "Exam dates appear only when the ministry publishes them.",
+ "ads_lib": "",
+ "daily_label": "تمرين اليوم",
+ "daily_label_fr": "L'exercice du jour"
 }
